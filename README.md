@@ -12,10 +12,10 @@
 |------------------|---------------|-------------------------------------------------------------------------------------------|
 | Daniel Solares   | @danntdm      | Project Manager, Data exploration, visualization, overall project coordination            |
 | Kyubin Hyun      | @hyunguy      | Data collection, exploratory data analysis (EDA), dataset documentation                   |
-| Christina Peralta| @nina2k5      | Pipeline organization, cross‑team communication, and integration of analytical outputs    |
-| Kavya Pokharel   | @kavyapokharel| Visualization, Model Training, Dataset, Overall                                                      |
-| Alex Tamanaha| @alexdlct| Visualization, Model Training, Dataset, Overall                                                      |
-| Sharanya Raj| @Sharanya-Raj| EDA, Visualization, GRU / CNN-GRU Model Implementation, Model Compression                                                      |
+| Christina Peralta| @nina2k5      | EDA, Visualization, GRU Model Implementation, Model Compression                           |
+| Kavya Pokharel   | @kavyapokharel| Visualization, Model Training, Dataset, Overall                                           |
+| Alex Tamanaha| @alexdlct| Visualization, Model Training, Dataset, Overall                                                    |
+| Sharanya Raj| @Sharanya-Raj| EDA, Visualization, GRU / CNN-GRU Model Implementation, Model Compression                       |
 
 
 
