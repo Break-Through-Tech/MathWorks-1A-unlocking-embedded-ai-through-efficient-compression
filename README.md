@@ -198,7 +198,7 @@ Training configurations and evaluation outputs should be recorded alongside each
 | Kavya | CNN | 100% |
 | Navya | Small two-layer Conv1D CNN | 93.64% |
 | Sharanya | GRU and one-layer Conv1D–GRU hybrid | 99.02% |
-| Christina | GRU | 66.67% |
+| Christina | GRU | 85.29% |
 | Alex | LSTM | 98% |
 
 These are preliminary team-reported results. Evaluation splits, model-to-score assignments, and checkpoint-selection procedures must be confirmed before treating these values as a controlled comparison of architectures.
