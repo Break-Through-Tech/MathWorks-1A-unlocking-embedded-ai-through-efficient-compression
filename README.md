@@ -36,7 +36,7 @@ We then proceeded to divide out different models to test in the following distri
 - **Sharanya**: GRU Model, CNN / GRU Hybrid Model with 1 Conv1D layer
     -   Validation Accuracy: 99.02%
 - **Christina**: GRU Model
-    -   Validation Accuracy: 66.67%
+    -   Validation Accuracy: 85.29%
 - **Alex**: LSTM Model
     -   Validation Accuracy: 98%
 
