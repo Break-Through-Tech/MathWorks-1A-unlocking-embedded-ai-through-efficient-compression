@@ -13,6 +13,8 @@
 | Kavya Pokharel   | @kavyapokharel| Visualization, Model Training, Dataset, Overall                                           |
 | Alex Tamanaha| @alexdlct| Visualization, Model Training, Dataset, Overall                                                    |
 | Sharanya Raj| @Sharanya-Raj| EDA, Visualization, GRU / CNN-GRU Model Implementation, Model Compression                       |
+| Navya Putrevu| @navyaput-lab| EDA, Visualization, Conv1D CNN Model Implementation, Model Compression (Projection)            |
+
 
 
 
